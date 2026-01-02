@@ -164,4 +164,5 @@ CMakeFiles/FOC.elf.dir/Core/Src/main.cpp.obj: \
  E:\STM32\ CubeMX\Projects\FOC\User\Hardware\TIM/PWM.hpp \
  E:\STM32\ CubeMX\Projects\FOC\Core\Inc/tim.h \
  E:\STM32\ CubeMX\Projects\FOC\User\Hardware\ADC/ADC.hpp \
- c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\cstdint
+ c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\cstdint \
+ E:\STM32\ CubeMX\Projects\FOC\User\INA199/INA199.hpp

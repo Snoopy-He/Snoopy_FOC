@@ -61,6 +61,7 @@ CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\tr1\poly_laguerre.tcc \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\tr1\riemann_zeta.tcc \
  E:\STM32\ CubeMX\Projects\FOC\User\FOC\FOC_Control.hpp \
+ E:\STM32\ CubeMX\Projects\FOC\User\PID/pid.hpp \
  E:\STM32\ CubeMX\Projects\FOC\User\DRV8313/DRV8313.hpp \
  E:\STM32\ CubeMX\Projects\FOC\User\Hardware\TIM/PWM.hpp \
  E:\STM32\ CubeMX\Projects\FOC\Core\Inc/tim.h \
@@ -101,9 +102,6 @@ CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: \
  E:\STM32\ CubeMX\Projects\FOC\User\Debug/Debug.hpp \
  E:\STM32\ CubeMX\Projects\FOC\User\INA199/INA199.hpp \
  E:\STM32\ CubeMX\Projects\FOC\User\Hardware\ADC/ADC.hpp \
- E:\STM32\ CubeMX\Projects\FOC\User\AS5600/AS5600.hpp \
- E:\STM32\ CubeMX\Projects\FOC\User\Hardware\IIC/IIC.hpp \
- E:\STM32\ CubeMX\Projects\FOC\Core\Inc/i2c.h \
  E:\STM32\ CubeMX\Projects\FOC\User\Filter/filter.hpp \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\algorithm \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\c++\10.3.1\utility \
@@ -165,4 +163,7 @@ CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\sys\_locale.h \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\strings.h \
  c:\progra~2\gnuarm~1\102021~1.10\arm-none-eabi\include\sys\string.h \
- E:\STM32\ CubeMX\Projects\FOC\User\Filter/kalman.hpp
+ E:\STM32\ CubeMX\Projects\FOC\User\Filter/kalman.hpp \
+ E:\STM32\ CubeMX\Projects\FOC\User\AS5600/AS5600.hpp \
+ E:\STM32\ CubeMX\Projects\FOC\User\Hardware\IIC/IIC.hpp \
+ E:\STM32\ CubeMX\Projects\FOC\Core\Inc/i2c.h

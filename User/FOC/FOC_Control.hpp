@@ -21,6 +21,9 @@ private:
     float ElectricalAngle_Set(float Shaft_Angle,uint8_t Pole_Pairs);
     float Angle_Normalize(float angle);
     void PhaseVoltage_Set(float uq,float ud,float Ele_Angle);
+    float Value_Limit(float value,float min,float max);
+    float Deg_to_Rad(float Degree);
+    float Rad_to_Deg(float Radian);
     float Target_Angle;
     float Uq;
     float Voltage_Supply;
@@ -35,7 +38,7 @@ private:
         float Uc;
     }U_Clarke;
 
-    PIDc Position_PID{};
+    PIDc Pos_PID{};
 
 };
 

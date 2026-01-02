@@ -11,22 +11,16 @@
 * @param  WhichPID PID结构体指针
 * @retval None
 */
-void PIDc::PID_Init(PID_t *WhichPID)
+void PIDc::PID_Init(PID_t *WhichPID,float Kp,float Ki,float Kd)
 { //初始化PID的默认参数
-    WhichPID->Kp1 = 0.0f;
-    WhichPID->Ki1 = 0.0f;
-    WhichPID->Kd1 = 0.0f;
+    WhichPID->Kp1 = Kp;
+    WhichPID->Ki1 = Ki;
+    WhichPID->Kd1 = Kd;
 
     WhichPID->PID_Precision = PID_DEFAULT_PRECISION;
     WhichPID->PID_ErrAllMax = PID_DEFAULT_ERRALL_MAX;
     WhichPID->PID_OutMax = PID_DEFAULT_OUTPUT_MAX;
     WhichPID->PID_OutStep = PID_DEFAULT_OUTPUT_STEP_MAX;
-}
-
-void PIDc::Param_Set(PID_t *WhichPID,float Kp,float Ki,float Kd){
-    WhichPID->Kp1 = Kp;
-    WhichPID->Ki1 = Ki;
-    WhichPID->Kd1 = Kd;
 }
 
 /*

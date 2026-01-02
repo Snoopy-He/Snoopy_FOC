@@ -53,4 +53,5 @@ CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.obj: \
  E:\STM32\ CubeMX\Projects\FOC\Drivers\STM32F4xx_HAL_Driver\Inc/stm32f4xx_hal_tim_ex.h \
  E:\STM32\ CubeMX\Projects\FOC\Drivers\STM32F4xx_HAL_Driver\Inc/stm32f4xx_hal_uart.h \
  E:\STM32\ CubeMX\Projects\FOC\User\FOC/FOC_Control.hpp \
+ E:\STM32\ CubeMX\Projects\FOC\User\PID/pid.hpp \
  E:\STM32\ CubeMX\Projects\FOC\User\Debug/Debug.hpp

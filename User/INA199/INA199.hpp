@@ -9,16 +9,21 @@
 
 #include <cstdint>
 #include "ADC.hpp"
+#include "filter.hpp"
 
 #define GAIN 50
 
+void INA199_Init();
+
 class INA199 {
 public:
+    void Init();
     void Get_Data(uint32_t pdata,float Register_Value);
     void Get_KCL_Data(float currency1,float currency2);
     float voltage;
     float Currency;
 private:
+    cFilter Currency_Filter;
 
 };
 

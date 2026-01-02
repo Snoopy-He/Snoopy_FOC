@@ -46,13 +46,13 @@ void AS5600_C::Read_Status(){
 
 void AS5600_C::Read_Speed(){
     if (Rx_Data.Angle-Last_Angle>180){//新的一圈
-        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle-360-Last_Angle)*200*60/360);
+        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle-360-Last_Angle)*1000*60/360);
     }
     else if(Rx_Data.Angle-Last_Angle<-180){
-        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle+360-Last_Angle)*200*60/360);
+        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle+360-Last_Angle)*1000*60/360);
     }
     else{
-        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle-Last_Angle)*200*60/360);
+        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle-Last_Angle)*1000*60/360);
     }
 
     Last_Angle = Rx_Data.Angle;

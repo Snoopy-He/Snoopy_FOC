@@ -25,7 +25,7 @@ void FOC_Control::Voltage_Set(float Voltage){
 }
 
 void FOC_Control::Speed_OpenLoop(float Target_Spd){
-    Target_Angle += Target_Spd * 2 * PI / 60 / 200;
+    Target_Angle += Target_Spd * 2 * PI / 60 / 1000;
     Uq = Voltage_Supply/5;
     PhaseVoltage_Set(Uq,0, ElectricalAngle_Set(Target_Angle,7));
     DRV8313.Channel_Set(0,U_Clarke.Ua/Voltage_Supply);

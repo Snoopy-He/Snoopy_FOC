@@ -19,7 +19,7 @@ void FOC_Task(void const * argument)
     {
         CurrentTime = xTaskGetTickCount();
         FOC.Loop();
-        vTaskDelayUntil(&CurrentTime, 5 / portTICK_RATE_MS);
+        vTaskDelayUntil(&CurrentTime, 1 / portTICK_RATE_MS);
     }
     /* USER CODE END Referee_Task */
 }

@@ -50,16 +50,14 @@ typedef struct
 #ifdef __cplusplus
 class PIDc {
 private:
+    void PID_Update(PID_t *WhichPID,float NowInput,float Target);
+    float PID_PositionPID(PID_t *WhichPID);
 
 public:
     void PID_Init(PID_t *WhichPID);
-    void PID_Update(PID_t *WhichPID,float NowInput,float Target);
-    void PID_Ramp_Update(PID_t *WhichPID,float NowInput,float Target,float Step);
-    float PID_PositionPID(PID_t *WhichPID);
+    void Param_Set(PID_t *WhichPID,float Kp,float Ki,float Kd);
     float Double_Pos_Spd_PID(PID_t *SpdParam,PID_t *PosParam,float Pos_Input,float Pos_Target,float Spd_Input);
-    float Single_Position_PID(PID_t *PosParam,float Pos_Input,float Pos_Target);
-    float Single_Speed_PID(PID_t *SpdParam,float Spd_Input,float Spd_Target);
-    float Single_SpeedRamp_PID(PID_t *SpdParam,float Spd_Input,float Spd_Target,float Step);
+    float SingleLoop_PID(PID_t *Which_PID, float Pos_Input, float Pos_Target);
     PID_t SpdParam;
     PID_t PosParam;
 };

@@ -5,10 +5,12 @@
 #ifndef FOC_INA199_HPP
 #define FOC_INA199_HPP
 
-#define R 0.1
+#define RI 0.1
 
 #include <cstdint>
 #include "ADC.hpp"
+
+#define GAIN 50
 
 class INA199 {
 public:

@@ -5,6 +5,8 @@
 #ifndef FOC_FOC_CONTROL_HPP
 #define FOC_FOC_CONTROL_HPP
 
+#include "pid.hpp"
+
 #define PI 3.14
 
 
@@ -32,6 +34,8 @@ private:
         float Ub;
         float Uc;
     }U_Clarke;
+
+    PIDc Position_PID{};
 
 };
 

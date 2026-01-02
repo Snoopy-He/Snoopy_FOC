@@ -13,7 +13,7 @@
 FOC_Control FOC;
 
 void FOC_Control::Loop(){
-    Speed_OpenLoop(60);
+    Speed_OpenLoop(10);
 }
 
 void FOC_Control::Voltage_Set(float Voltage){

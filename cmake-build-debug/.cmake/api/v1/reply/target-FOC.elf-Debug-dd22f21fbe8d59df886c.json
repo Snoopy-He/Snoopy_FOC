@@ -29,7 +29,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 73,
+				"line" : 75,
 				"parent" : 0
 			},
 			{
@@ -41,19 +41,19 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 69,
-				"parent" : 0
-			},
-			{
-				"command" : 1,
-				"file" : 0,
-				"line" : 70,
-				"parent" : 0
-			},
-			{
-				"command" : 1,
-				"file" : 0,
 				"line" : 71,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 72,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 73,
 				"parent" : 0
 			},
 			{
@@ -95,7 +95,7 @@
 			{
 				"command" : 4,
 				"file" : 0,
-				"line" : 63,
+				"line" : 65,
 				"parent" : 0
 			},
 			{
@@ -261,6 +261,14 @@
 				{
 					"backtrace" : 14,
 					"path" : "E:/STM32 CubeMX/Projects/FOC/User/INA199"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/Filter"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/PID"
 				}
 			],
 			"language" : "C",
@@ -467,6 +475,14 @@
 				{
 					"backtrace" : 14,
 					"path" : "E:/STM32 CubeMX/Projects/FOC/User/INA199"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/Filter"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/PID"
 				}
 			],
 			"language" : "CXX",
@@ -483,14 +499,16 @@
 				16,
 				148,
 				150,
-				153,
+				152,
 				155,
 				157,
 				159,
-				162,
-				164,
+				163,
 				165,
-				167
+				168,
+				170,
+				172,
+				174
 			]
 		},
 		{
@@ -648,6 +666,14 @@
 				{
 					"backtrace" : 14,
 					"path" : "E:/STM32 CubeMX/Projects/FOC/User/INA199"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/Filter"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "E:/STM32 CubeMX/Projects/FOC/User/PID"
 				}
 			],
 			"language" : "ASM",
@@ -827,15 +853,19 @@
 				142,
 				149,
 				151,
-				152,
+				153,
 				154,
 				156,
 				158,
 				160,
-				161,
-				163,
+				162,
+				164,
 				166,
-				168
+				167,
+				169,
+				171,
+				173,
+				175
 			]
 		},
 		{
@@ -889,14 +919,16 @@
 				147,
 				148,
 				150,
-				153,
+				152,
 				155,
 				157,
 				159,
-				162,
-				164,
+				163,
 				165,
-				167
+				168,
+				170,
+				172,
+				174
 			]
 		},
 		{
@@ -907,7 +939,8 @@
 				28,
 				59,
 				96,
-				169
+				161,
+				176
 			]
 		}
 	],
@@ -1713,6 +1746,17 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 1,
+			"path" : "Tasks/Sensor_Task/Sensor_Task.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Tasks/Sensor_Task/Sensor_Task.hpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
 			"path" : "User/AS5600/AS5600.cpp",
 			"sourceGroupIndex" : 1
 		},
@@ -1761,6 +1805,27 @@
 		},
 		{
 			"backtrace" : 1,
+			"path" : "User/Filter/Kalman.md",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "User/Filter/filter.hpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "User/Filter/kalman.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "User/Filter/kalman.hpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
 			"compileGroupIndex" : 1,
 			"path" : "User/Hardware/ADC/ADC.cpp",
 			"sourceGroupIndex" : 1
@@ -1789,12 +1854,6 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 1,
-			"path" : "User/Hardware/TIM/TIM.cpp",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 1,
-			"compileGroupIndex" : 1,
 			"path" : "User/Hardware/USART/USART_BSP.cpp",
 			"sourceGroupIndex" : 1
 		},
@@ -1812,6 +1871,17 @@
 		{
 			"backtrace" : 1,
 			"path" : "User/INA199/INA199.hpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "User/PID/pid.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "User/PID/pid.hpp",
 			"sourceGroupIndex" : 0
 		},
 		{

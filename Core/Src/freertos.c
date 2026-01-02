@@ -49,6 +49,7 @@
 /* USER CODE END Variables */
 osThreadId defaultTaskHandle;
 osThreadId foctaskHandle;
+osThreadId sensor_taskHandle;
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
@@ -57,6 +58,7 @@ osThreadId foctaskHandle;
 
 void StartDefaultTask(void const * argument);
 void FOC_Task(void const * argument);
+void Sensor_Task(void const * argument);
 
 void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
 
@@ -111,6 +113,10 @@ void MX_FREERTOS_Init(void) {
   osThreadDef(foctask, FOC_Task, osPriorityIdle, 0, 1024);
   foctaskHandle = osThreadCreate(osThread(foctask), NULL);
 
+  /* definition and creation of sensor_task */
+  osThreadDef(sensor_task, Sensor_Task, osPriorityIdle, 0, 256);
+  sensor_taskHandle = osThreadCreate(osThread(sensor_task), NULL);
+
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
   /* USER CODE END RTOS_THREADS */
@@ -151,6 +157,24 @@ __weak void FOC_Task(void const * argument)
     osDelay(1);
   }
   /* USER CODE END FOC_Task */
+}
+
+/* USER CODE BEGIN Header_Sensor_Task */
+/**
+* @brief Function implementing the sensor_task thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_Sensor_Task */
+__weak void Sensor_Task(void const * argument)
+{
+  /* USER CODE BEGIN Sensor_Task */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+  }
+  /* USER CODE END Sensor_Task */
 }
 
 /* Private application code --------------------------------------------------*/

@@ -11,12 +11,9 @@
 
 int main(){
     Main_Init();
-    //AS5600.Init();
-    //usart_printf("Init_Ok2222!\r\n");
-    //AS5600.AS5600_SelfCheck();
+    AS5600.AS5600_SelfCheck();
     DRV8313.Init();
     DRV8313.Open();
-    adc.Init();
     usart_printf("Init_Ok!\r\n");
     OS_Init();
     while (1){

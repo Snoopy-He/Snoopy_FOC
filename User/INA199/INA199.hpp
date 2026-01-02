@@ -5,20 +5,21 @@
 #ifndef FOC_INA199_HPP
 #define FOC_INA199_HPP
 
+#define R 0.1
 
 #include <cstdint>
 #include "ADC.hpp"
 
 class INA199 {
 public:
-    void Get_Data(uint32_t pdata);
+    void Get_Data(uint32_t pdata,float Register_Value);
+    void Get_KCL_Data(float currency1,float currency2);
     float voltage;
-private:
-    float ohm;
     float Currency;
+private:
 
 };
 
-extern INA199 I1,I2;
+extern INA199 I1,I2,I3;
 
 #endif //FOC_INA199_HPP

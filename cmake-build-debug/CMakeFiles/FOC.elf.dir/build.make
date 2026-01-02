@@ -728,10 +728,24 @@ CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.s"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\Tasks\FOC_Task\FOC_Task.cpp" -o CMakeFiles\FOC.elf.dir\Tasks\FOC_Task\FOC_Task.cpp.s
 
+CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
+CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/Tasks/Sensor_Task/Sensor_Task.cpp
+CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj -MF CMakeFiles\FOC.elf.dir\Tasks\Sensor_Task\Sensor_Task.cpp.obj.d -o CMakeFiles\FOC.elf.dir\Tasks\Sensor_Task\Sensor_Task.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\Tasks\Sensor_Task\Sensor_Task.cpp"
+
+CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.i"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "E:\STM32 CubeMX\Projects\FOC\Tasks\Sensor_Task\Sensor_Task.cpp" > CMakeFiles\FOC.elf.dir\Tasks\Sensor_Task\Sensor_Task.cpp.i
+
+CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.s"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\Tasks\Sensor_Task\Sensor_Task.cpp" -o CMakeFiles\FOC.elf.dir\Tasks\Sensor_Task\Sensor_Task.cpp.s
+
 CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/AS5600/AS5600.cpp
 CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\AS5600\AS5600.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\AS5600\AS5600.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\AS5600\AS5600.cpp"
 
 CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.i: cmake_force
@@ -745,7 +759,7 @@ CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.s: cmake_force
 CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/DRV8313/DRV8313.cpp
 CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\DRV8313\DRV8313.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\DRV8313\DRV8313.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\DRV8313\DRV8313.cpp"
 
 CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.i: cmake_force
@@ -759,7 +773,7 @@ CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.s: cmake_force
 CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Debug/Debug.cpp
 CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Debug\Debug.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Debug\Debug.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Debug\Debug.cpp"
 
 CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.i: cmake_force
@@ -773,7 +787,7 @@ CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.s: cmake_force
 CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/FOC/FOC_Control.cpp
 CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\FOC\FOC_Control.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\FOC\FOC_Control.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\FOC\FOC_Control.cpp"
 
 CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.i: cmake_force
@@ -784,10 +798,24 @@ CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.s"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\FOC\FOC_Control.cpp" -o CMakeFiles\FOC.elf.dir\User\FOC\FOC_Control.cpp.s
 
+CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
+CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Filter/kalman.cpp
+CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Filter\kalman.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Filter\kalman.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Filter\kalman.cpp"
+
+CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.i"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "E:\STM32 CubeMX\Projects\FOC\User\Filter\kalman.cpp" > CMakeFiles\FOC.elf.dir\User\Filter\kalman.cpp.i
+
+CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.s"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\Filter\kalman.cpp" -o CMakeFiles\FOC.elf.dir\User\Filter\kalman.cpp.s
+
 CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Hardware/ADC/ADC.cpp
 CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Hardware\ADC\ADC.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Hardware\ADC\ADC.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Hardware\ADC\ADC.cpp"
 
 CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.i: cmake_force
@@ -801,7 +829,7 @@ CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.s: cmake_force
 CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Hardware/TIM/PWM.cpp
 CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Hardware\TIM\PWM.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Hardware\TIM\PWM.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Hardware\TIM\PWM.cpp"
 
 CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.i: cmake_force
@@ -812,24 +840,10 @@ CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.s"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\Hardware\TIM\PWM.cpp" -o CMakeFiles\FOC.elf.dir\User\Hardware\TIM\PWM.cpp.s
 
-CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
-CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Hardware/TIM/TIM.cpp
-CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj"
-	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Hardware\TIM\TIM.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Hardware\TIM\TIM.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Hardware\TIM\TIM.cpp"
-
-CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.i"
-	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "E:\STM32 CubeMX\Projects\FOC\User\Hardware\TIM\TIM.cpp" > CMakeFiles\FOC.elf.dir\User\Hardware\TIM\TIM.cpp.i
-
-CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.s"
-	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\Hardware\TIM\TIM.cpp" -o CMakeFiles\FOC.elf.dir\User\Hardware\TIM\TIM.cpp.s
-
 CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/Hardware/USART/USART_BSP.cpp
 CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\Hardware\USART\USART_BSP.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\Hardware\USART\USART_BSP.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\Hardware\USART\USART_BSP.cpp"
 
 CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.i: cmake_force
@@ -843,7 +857,7 @@ CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.s: cmake_force
 CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
 CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/INA199/INA199.cpp
 CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\INA199\INA199.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\INA199\INA199.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\INA199\INA199.cpp"
 
 CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.i: cmake_force
@@ -853,6 +867,20 @@ CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.i: cmake_force
 CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.s"
 	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\INA199\INA199.cpp" -o CMakeFiles\FOC.elf.dir\User\INA199\INA199.cpp.s
+
+CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj: CMakeFiles/FOC.elf.dir/flags.make
+CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj: E:/STM32\ CubeMX/Projects/FOC/User/PID/pid.cpp
+CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj: CMakeFiles/FOC.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj -MF CMakeFiles\FOC.elf.dir\User\PID\pid.cpp.obj.d -o CMakeFiles\FOC.elf.dir\User\PID\pid.cpp.obj -c "E:\STM32 CubeMX\Projects\FOC\User\PID\pid.cpp"
+
+CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.i"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "E:\STM32 CubeMX\Projects\FOC\User\PID\pid.cpp" > CMakeFiles\FOC.elf.dir\User\PID\pid.cpp.i
+
+CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.s"
+	C:\PROGRA~2\GNUARM~1\102021~1.10\bin\AR10B2~1.EXE $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "E:\STM32 CubeMX\Projects\FOC\User\PID\pid.cpp" -o CMakeFiles\FOC.elf.dir\User\PID\pid.cpp.s
 
 # Object files for target FOC.elf
 FOC_elf_OBJECTS = \
@@ -903,15 +931,17 @@ FOC_elf_OBJECTS = \
 "CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj" \
 "CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj" \
 "CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.obj" \
+"CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj" \
+"CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj" \
-"CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj" \
 "CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj" \
-"CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj"
+"CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj" \
+"CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj"
 
 # External object files for target FOC.elf
 FOC_elf_EXTERNAL_OBJECTS =
@@ -963,18 +993,20 @@ FOC.elf: CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/stream_b
 FOC.elf: CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.obj
+FOC.elf: CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj
+FOC.elf: CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj
-FOC.elf: CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj
+FOC.elf: CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj
 FOC.elf: CMakeFiles/FOC.elf.dir/build.make
 FOC.elf: CMakeFiles/FOC.elf.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_57) "Linking CXX executable FOC.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="E:\STM32 CubeMX\Projects\FOC\cmake-build-debug\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_59) "Linking CXX executable FOC.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\FOC.elf.dir\link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Building E:/STM32 CubeMX/Projects/FOC/cmake-build-debug/FOC.hex"
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Building E:/STM32 CubeMX/Projects/FOC/cmake-build-debug/FOC.bin"

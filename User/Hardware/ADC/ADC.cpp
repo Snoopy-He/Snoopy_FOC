@@ -7,6 +7,6 @@
 
 ADC_c adc;
 
-void ADC_c::Init(){
+void ADC_c::Get_Value(){
     HAL_ADC_Start_DMA(&hadc1,(uint32_t*)&ADC_Buffer,2);
 }

@@ -43,6 +43,7 @@ void OS_Init();
 /* Exported constants --------------------------------------------------------*/
 /* USER CODE BEGIN EC */
 void FOC_Task(void const * argument);
+void Sensor_Task(void const * argument);
 /* USER CODE END EC */
 
 /* Exported macro ------------------------------------------------------------*/

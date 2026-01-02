@@ -13,7 +13,7 @@
 FOC_Control FOC;
 
 void FOC_Control::Loop(){
-    Speed_OpenLoop(15);
+    Speed_OpenLoop(60);
 }
 
 void FOC_Control::Voltage_Set(float Voltage){
@@ -22,14 +22,19 @@ void FOC_Control::Voltage_Set(float Voltage){
 
 void FOC_Control::Speed_OpenLoop(float Target_Spd){
     Target_Angle += Target_Spd * 2 * PI / 60 / 200;
-    Uq = Voltage_Supply/5;
+    Uq = Voltage_Supply/7;
     PhaseVoltage_Set(Uq,0, ElectricalAngle_Set(Target_Angle,7));
     DRV8313.Channel_Set(0,U_Clarke.Ua/Voltage_Supply);
     DRV8313.Channel_Set(1,U_Clarke.Ub/Voltage_Supply);
     DRV8313.Channel_Set(2,U_Clarke.Uc/Voltage_Supply);
     //usart_printf("%.3f\r\n",AS5600.Rx_Data.Speed);
     //usart_printf("%.3f,%.3f\r\n",I1.voltage,I2.voltage);
-    usart_printf("%.2f,%.2f,%.2f\r\n",U_Clarke.Ua/Voltage_Supply,U_Clarke.Ub/Voltage_Supply,U_Clarke.Uc/Voltage_Supply);
+    //usart_printf("%.2f,%.2f,%.2f\r\n",U_Clarke.Ua/Voltage_Supply,U_Clarke.Ub/Voltage_Supply,U_Clarke.Uc/Voltage_Supply);
+}
+
+void FOC_Control::Position_Loop(float Target_Pos,float Current_Pos){
+    Current_Pos>360.0f?Current_Pos = 360.0f:Current_Pos;    //限幅，同时剔除错误数据
+    Current_Pos<0.0f?Current_Pos = 0.0f:Current_Pos;
 }
 
 float FOC_Control::ElectricalAngle_Set(float Shaft_Angle,uint8_t Pole_Pairs){

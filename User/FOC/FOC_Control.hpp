@@ -15,6 +15,7 @@ public:
     void Voltage_Set(float Voltage);
 private:
     void Speed_OpenLoop(float Target_Spd);
+    void Position_Loop(float Target_Pos,float Current_Pos);
     float ElectricalAngle_Set(float Shaft_Angle,uint8_t Pole_Pairs);
     float Angle_Normalize(float angle);
     void PhaseVoltage_Set(float uq,float ud,float Ele_Angle);

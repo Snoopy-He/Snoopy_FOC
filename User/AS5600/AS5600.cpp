@@ -10,7 +10,7 @@
 AS5600_C AS5600(&hi2c1);
 
 void AS5600_C::Init(){
-    HAL_TIM_Base_Start_IT(&htim3);
+    Speed_Filter.cLowPass.Init(10,0.005);
 }
 
 void AS5600_C::AS5600_SelfCheck() {
@@ -46,10 +46,10 @@ void AS5600_C::Read_Status(){
 
 void AS5600_C::Read_Speed(){
     if (abs(Last_Angle-Rx_Data.Angle)>180){//新的一圈
-        Rx_Data.Speed = (Rx_Data.Angle+360-Last_Angle)*200*60/360;
+        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle+360-Last_Angle)*200*60/360);
     }
     else{
-        Rx_Data.Speed = (Rx_Data.Angle-Last_Angle)*200*60/360;
+        Rx_Data.Speed = Speed_Filter.cLowPass.filter((Rx_Data.Angle-Last_Angle)*200*60/360);
     }
 
     Last_Angle = Rx_Data.Angle;

@@ -10,7 +10,7 @@
 
 class ADC_c {
 public:
-    void Init();
+    void Get_Value();
     uint16_t ADC_Buffer[2];
 private:
 };

@@ -1247,6 +1247,30 @@ Tasks/FOC_Task/FOC_Task.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.s
 .PHONY : Tasks/FOC_Task/FOC_Task.cpp.s
 
+Tasks/Sensor_Task/Sensor_Task.obj: Tasks/Sensor_Task/Sensor_Task.cpp.obj
+.PHONY : Tasks/Sensor_Task/Sensor_Task.obj
+
+# target to build an object file
+Tasks/Sensor_Task/Sensor_Task.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj
+.PHONY : Tasks/Sensor_Task/Sensor_Task.cpp.obj
+
+Tasks/Sensor_Task/Sensor_Task.i: Tasks/Sensor_Task/Sensor_Task.cpp.i
+.PHONY : Tasks/Sensor_Task/Sensor_Task.i
+
+# target to preprocess a source file
+Tasks/Sensor_Task/Sensor_Task.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.i
+.PHONY : Tasks/Sensor_Task/Sensor_Task.cpp.i
+
+Tasks/Sensor_Task/Sensor_Task.s: Tasks/Sensor_Task/Sensor_Task.cpp.s
+.PHONY : Tasks/Sensor_Task/Sensor_Task.s
+
+# target to generate assembly for a file
+Tasks/Sensor_Task/Sensor_Task.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.s
+.PHONY : Tasks/Sensor_Task/Sensor_Task.cpp.s
+
 User/AS5600/AS5600.obj: User/AS5600/AS5600.cpp.obj
 .PHONY : User/AS5600/AS5600.obj
 
@@ -1343,6 +1367,30 @@ User/FOC/FOC_Control.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.s
 .PHONY : User/FOC/FOC_Control.cpp.s
 
+User/Filter/kalman.obj: User/Filter/kalman.cpp.obj
+.PHONY : User/Filter/kalman.obj
+
+# target to build an object file
+User/Filter/kalman.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj
+.PHONY : User/Filter/kalman.cpp.obj
+
+User/Filter/kalman.i: User/Filter/kalman.cpp.i
+.PHONY : User/Filter/kalman.i
+
+# target to preprocess a source file
+User/Filter/kalman.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.i
+.PHONY : User/Filter/kalman.cpp.i
+
+User/Filter/kalman.s: User/Filter/kalman.cpp.s
+.PHONY : User/Filter/kalman.s
+
+# target to generate assembly for a file
+User/Filter/kalman.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.s
+.PHONY : User/Filter/kalman.cpp.s
+
 User/Hardware/ADC/ADC.obj: User/Hardware/ADC/ADC.cpp.obj
 .PHONY : User/Hardware/ADC/ADC.obj
 
@@ -1391,30 +1439,6 @@ User/Hardware/TIM/PWM.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.s
 .PHONY : User/Hardware/TIM/PWM.cpp.s
 
-User/Hardware/TIM/TIM.obj: User/Hardware/TIM/TIM.cpp.obj
-.PHONY : User/Hardware/TIM/TIM.obj
-
-# target to build an object file
-User/Hardware/TIM/TIM.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj
-.PHONY : User/Hardware/TIM/TIM.cpp.obj
-
-User/Hardware/TIM/TIM.i: User/Hardware/TIM/TIM.cpp.i
-.PHONY : User/Hardware/TIM/TIM.i
-
-# target to preprocess a source file
-User/Hardware/TIM/TIM.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.i
-.PHONY : User/Hardware/TIM/TIM.cpp.i
-
-User/Hardware/TIM/TIM.s: User/Hardware/TIM/TIM.cpp.s
-.PHONY : User/Hardware/TIM/TIM.s
-
-# target to generate assembly for a file
-User/Hardware/TIM/TIM.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.s
-.PHONY : User/Hardware/TIM/TIM.cpp.s
-
 User/Hardware/USART/USART_BSP.obj: User/Hardware/USART/USART_BSP.cpp.obj
 .PHONY : User/Hardware/USART/USART_BSP.obj
 
@@ -1462,6 +1486,30 @@ User/INA199/INA199.s: User/INA199/INA199.cpp.s
 User/INA199/INA199.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.s
 .PHONY : User/INA199/INA199.cpp.s
+
+User/PID/pid.obj: User/PID/pid.cpp.obj
+.PHONY : User/PID/pid.obj
+
+# target to build an object file
+User/PID/pid.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj
+.PHONY : User/PID/pid.cpp.obj
+
+User/PID/pid.i: User/PID/pid.cpp.i
+.PHONY : User/PID/pid.i
+
+# target to preprocess a source file
+User/PID/pid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.i
+.PHONY : User/PID/pid.cpp.i
+
+User/PID/pid.s: User/PID/pid.cpp.s
+.PHONY : User/PID/pid.s
+
+# target to generate assembly for a file
+User/PID/pid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\FOC.elf.dir\build.make CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.s
+.PHONY : User/PID/pid.cpp.s
 
 # Help Target
 help:
@@ -1612,6 +1660,9 @@ help:
 	@echo ... Tasks/FOC_Task/FOC_Task.obj
 	@echo ... Tasks/FOC_Task/FOC_Task.i
 	@echo ... Tasks/FOC_Task/FOC_Task.s
+	@echo ... Tasks/Sensor_Task/Sensor_Task.obj
+	@echo ... Tasks/Sensor_Task/Sensor_Task.i
+	@echo ... Tasks/Sensor_Task/Sensor_Task.s
 	@echo ... User/AS5600/AS5600.obj
 	@echo ... User/AS5600/AS5600.i
 	@echo ... User/AS5600/AS5600.s
@@ -1624,21 +1675,24 @@ help:
 	@echo ... User/FOC/FOC_Control.obj
 	@echo ... User/FOC/FOC_Control.i
 	@echo ... User/FOC/FOC_Control.s
+	@echo ... User/Filter/kalman.obj
+	@echo ... User/Filter/kalman.i
+	@echo ... User/Filter/kalman.s
 	@echo ... User/Hardware/ADC/ADC.obj
 	@echo ... User/Hardware/ADC/ADC.i
 	@echo ... User/Hardware/ADC/ADC.s
 	@echo ... User/Hardware/TIM/PWM.obj
 	@echo ... User/Hardware/TIM/PWM.i
 	@echo ... User/Hardware/TIM/PWM.s
-	@echo ... User/Hardware/TIM/TIM.obj
-	@echo ... User/Hardware/TIM/TIM.i
-	@echo ... User/Hardware/TIM/TIM.s
 	@echo ... User/Hardware/USART/USART_BSP.obj
 	@echo ... User/Hardware/USART/USART_BSP.i
 	@echo ... User/Hardware/USART/USART_BSP.s
 	@echo ... User/INA199/INA199.obj
 	@echo ... User/INA199/INA199.i
 	@echo ... User/INA199/INA199.s
+	@echo ... User/PID/pid.obj
+	@echo ... User/PID/pid.i
+	@echo ... User/PID/pid.s
 .PHONY : help
 
 

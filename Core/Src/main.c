@@ -69,7 +69,6 @@ void Main_Init(){
     MX_I2C1_Init();
     MX_USART6_UART_Init();
     MX_TIM2_Init();
-    MX_TIM3_Init();
     MX_ADC1_Init();
 }
 

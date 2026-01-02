@@ -41,6 +41,8 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "E:/STM32 CubeMX/Projects/FOC/User/DRV8313"
   "E:/STM32 CubeMX/Projects/FOC/User/FOC"
   "E:/STM32 CubeMX/Projects/FOC/User/INA199"
+  "E:/STM32 CubeMX/Projects/FOC/User/Filter"
+  "E:/STM32 CubeMX/Projects/FOC/User/PID"
   )
 
 # The set of dependency files which are needed:
@@ -91,15 +93,17 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "E:/STM32 CubeMX/Projects/FOC/Middlewares/Third_Party/FreeRTOS/Source/timers.c" "CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj" "gcc" "CMakeFiles/FOC.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/Core/Src/main.cpp" "CMakeFiles/FOC.elf.dir/Core/Src/main.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/Core/Src/main.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/Tasks/FOC_Task/FOC_Task.cpp" "CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/Tasks/FOC_Task/FOC_Task.cpp.obj.d"
+  "E:/STM32 CubeMX/Projects/FOC/Tasks/Sensor_Task/Sensor_Task.cpp" "CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/Tasks/Sensor_Task/Sensor_Task.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/AS5600/AS5600.cpp" "CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/AS5600/AS5600.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/DRV8313/DRV8313.cpp" "CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/DRV8313/DRV8313.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/Debug/Debug.cpp" "CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Debug/Debug.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/FOC/FOC_Control.cpp" "CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/FOC/FOC_Control.cpp.obj.d"
+  "E:/STM32 CubeMX/Projects/FOC/User/Filter/kalman.cpp" "CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Filter/kalman.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/Hardware/ADC/ADC.cpp" "CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Hardware/ADC/ADC.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/Hardware/TIM/PWM.cpp" "CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Hardware/TIM/PWM.cpp.obj.d"
-  "E:/STM32 CubeMX/Projects/FOC/User/Hardware/TIM/TIM.cpp" "CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Hardware/TIM/TIM.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/Hardware/USART/USART_BSP.cpp" "CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/Hardware/USART/USART_BSP.cpp.obj.d"
   "E:/STM32 CubeMX/Projects/FOC/User/INA199/INA199.cpp" "CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/INA199/INA199.cpp.obj.d"
+  "E:/STM32 CubeMX/Projects/FOC/User/PID/pid.cpp" "CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj" "gcc" "CMakeFiles/FOC.elf.dir/User/PID/pid.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

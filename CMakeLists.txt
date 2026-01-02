@@ -58,7 +58,9 @@ include_directories(User/Hardware/ADC
         User/AS5600
         User/DRV8313
         User/FOC
-        User/INA199)
+        User/INA199
+        User/Filter
+        User/PID)
 
 add_definitions(-DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xC)
 

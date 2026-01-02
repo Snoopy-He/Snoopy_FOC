@@ -6,6 +6,7 @@
 #define FOC_AS5600_HPP
 
 #include "IIC.hpp"
+#include "filter.hpp"
 
 class AS5600_C :public IIC{
 public:
@@ -29,6 +30,7 @@ private:
     void Read_Speed();
     uint8_t Buffer[16] = {0};
     float Last_Angle = 0.0f;
+    cFilter Speed_Filter{};
 };
 
 extern AS5600_C AS5600;

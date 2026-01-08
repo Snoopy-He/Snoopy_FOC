@@ -59,3 +59,4 @@ void AS5600_C::Read_Speed(){
 }
 
 
+
